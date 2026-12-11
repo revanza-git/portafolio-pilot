@@ -4,7 +4,7 @@ Production-ready Go Fiber API implementing the DeFi Dashboard OpenAPI specificat
 
 ## Tech Stack
 
-- **Go 1.22+** - Programming language
+- **Go 1.26+** - Programming language
 - **Fiber v2** - Web framework
 - **PostgreSQL** - Database
 - **pgx + sqlc** - Database access

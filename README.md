@@ -22,7 +22,7 @@ A professional full-stack DeFi portfolio management dashboard built with React, 
 - **Recharts** for data visualization
 
 ### Backend
-- **Go 1.22+** with Fiber framework
+- **Go 1.26+** with Fiber framework
 - **PostgreSQL** database with migrations
 - **Docker** containerization with Docker Compose
 - **REST API** with comprehensive endpoints
@@ -33,7 +33,7 @@ A professional full-stack DeFi portfolio management dashboard built with React, 
 
 ### Prerequisites
 - **Docker & Docker Compose** (recommended)
-- **OR** Node.js 18+ and Go 1.22+ for local development
+- **OR** Node.js 20+ and Go 1.26+ for local development
 - Git
 
 ## 🐳 Docker Setup (Recommended) - Infrastructure + API in Docker, Frontend Local
